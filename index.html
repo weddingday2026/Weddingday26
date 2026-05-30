@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Приглашение на свадьбу Павла и Александры</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Cormorant+Garamond:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Cormorant Garamond', serif;
+            background-color: #fffaf7;
+            color: #5a4a42;
+            line-height: 1.6;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        :root {
+            --peach: #ffd8c9;
+            --blush: #f8c9c9;
+            --warm-beige: #f5e6d3;
+            --dusty-rose: #e8b4b4;
+            --soft-apricot: #ffccb3;
+            --warm-gray: #8c7c6d;
+            --soft-brown: #a99282;
+            --light-cream: #fff9f3;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            animation: fadeIn 1s ease-out;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, var(--peach) 0%, var(--soft-apricot) 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px 20px;
+            position: relative;
+            overflow: hidden;
+            animation: gradientShift 20s ease-in-out infinite alternate;
+        }
+
+        @keyframes gradientShift {
+            0% { background: linear-gradient(135deg, var(--peach) 0%, var(--soft-apricot) 100%); }
+            100% { background: linear-gradient(135deg, var(--soft-apricot) 0%, var(--peach) 100%); }
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23ffffff' fill-opacity='0.2' fill-rule='evenodd'/%3E%3C/svg%3E");
+            opacity: 0.3;
+            animation: float 60s linear infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px) translateX(0px); }
+            50% { transform: translateY(-20px) translateX(20px); }
+            100% { transform: translateY(0px) translateX(0px); }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            background-color: rgba(255, 255, 255, 0.9);
+            padding: 60px 50px;
+            border-radius: 25px;
+            box-shadow: 0 20px 40px rgba(232, 180, 180, 0.15);
+            max-width: 800px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            animation: fadeInUp 1.2s cubic-bezier(0.22, 0.61, 0.36, 1) 0.3s both;
+            transition: all 0.5s ease;
+        }
+
+        .hero-content:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 30px 60px rgba(232, 180, 180, 0.25);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .names {
+            font-family: 'Playfair Display', serif;
+            font-size: 4.5rem;
+            font-weight: 600;
+            color: var(--warm-gray);
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+            animation: slideInLeft 1s ease-out 0.5s both;
+        }
+
+        .names span {
+            color: var(--warm-gray);
+            font-size: 4rem;
+            margin: 0 15px;
+        }
+
+        .heart-icon {
+            color: var(--dusty-rose);
+            font-size: 3.5rem;
+            margin-left: 15px;
+            animation: heartBeat 1.5s ease-in-out infinite;
+            display: inline-block;
+        }
+
+        @keyframes heartBeat {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+
+        @keyframes slideInLeft {
+            from { opacity: 0; transform: translateX(-50px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+
+        .invitation-text {
+            font-size: 1.5rem;
+            color: var(--soft-brown);
+            margin-bottom: 30px;
+            line-height: 1.8;
+            font-style: italic;
+            animation: fadeIn 1.5s ease-out 1s both;
+        }
+
+        /* Calendar */
+        .calendar {
+            display: inline-block;
+            background: white;
+            border-radius: 20px;
+            padding: 20px 40px;
+            margin-top: 30px;
+            box-shadow: 0 10px 25px rgba(140, 124, 109, 0.1);
+            animation: fadeIn 1.5s ease-out 1.2s both;
+        }
+
+        .calendar-header {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            color: var(--warm-gray);
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+
+        .calendar-date {
+            font-size: 1.8rem;
+            font-weight: 500;
+            color: var(--dusty-rose);
+            font-family: 'Playfair Display', serif;
+            white-space: nowrap;
+        }
+
+        .calendar-heart {
+            color: var(--blush);
+            font-size: 1.5rem;
+            margin-left: 10px;
+            animation: heartBeat 1.5s infinite;
+            display: inline-block;
+        }
+
+        .content-section {
+            padding: 80px 0;
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 1s ease;
+        }
+
+        .content-section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .section-title {
+            text-align: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            margin-bottom: 30px;
+            color: var(--warm-gray);
+            position: relative;
+            font-weight: 500;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.8s ease 0.2s;
+        }
+
+        .content-section.visible .section-title {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .section-title::after {
+            content: '❤';
+            display: block;
+            color: var(--dusty-rose);
+            font-size: 2rem;
+            margin-top: 15px;
+            opacity: 0.7;
+            animation: heartBeat 1.5s infinite;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.3rem;
+            color: var(--soft-brown);
+            margin-bottom: 60px;
+            font-style: italic;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.8s ease 0.4s;
+        }
+
+        .content-section.visible .section-subtitle {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .events-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+            margin-bottom: 80px;
+        }
+
+        .event-card {
+            background-color: var(--light-cream);
+            border-radius: 20px;
+            padding: 40px 35px;
+            box-shadow: 0 15px 35px rgba(140, 124, 109, 0.08);
+            text-align: center;
+            transition: all 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            border: 1px solid rgba(232, 180, 180, 0.2);
+            opacity: 0;
+            transform: translateY(30px);
+            animation: cardAppear 0.8s ease forwards;
+        }
+
+        .event-card:nth-child(1) { animation-delay: 0.3s; }
+        .event-card:nth-child(2) { animation-delay: 0.6s; }
+
+        @keyframes cardAppear {
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .event-card:hover {
+            transform: translateY(-15px) scale(1.02);
+            box-shadow: 0 25px 50px rgba(140, 124, 109, 0.15);
+            border-color: var(--dusty-rose);
+        }
+
+        .event-icon {
+            font-size: 2.8rem;
+            color: var(--dusty-rose);
+            margin-bottom: 25px;
+            display: inline-block;
+            transition: all 0.5s ease;
+        }
+
+        .event-card:hover .event-icon {
+            transform: scale(1.2) rotate(10deg);
+            color: var(--blush);
+        }
+
+        .event-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: var(--warm-gray);
+            transition: all 0.3s ease;
+        }
+
+        .event-card:hover .event-title {
+            color: var(--dusty-rose);
+        }
+
+        .event-time {
+            font-size: 1.8rem;
+            color: var(--dusty-rose);
+            margin: 20px 0;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        .event-card:hover .event-time {
+            transform: scale(1.1);
+        }
+
+        .event-location {
+            font-size: 1.3rem;
+            color: var(--soft-brown);
+            margin-top: 15px;
+            font-style: italic;
+            transition: all 0.3s ease;
+        }
+
+        /* Confirmation Section */
+        .confirmation-section {
+            background-color: var(--warm-beige);
+            padding: 80px 0;
+            border-radius: 30px;
+            margin: 60px 0;
+            text-align: center;
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 1s ease 1s;
+        }
+
+        .confirmation-section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .confirmation-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: var(--warm-gray);
+            margin-bottom: 30px;
+        }
+
+        .confirmation-text {
+            font-size: 1.3rem;
+            color: var(--soft-brown);
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.8;
+        }
+
+        .deadline {
+            font-size: 1.4rem;
+            color: var(--dusty-rose);
+            font-weight: 500;
+            margin-top: 25px;
+            padding: 10px 25px;
+            background-color: white;
+            border-radius: 50px;
+            display: inline-block;
+        }
+
+        /* Wine Section */
+        .wine-section {
+            background-color: var(--light-cream);
+            padding: 80px 0;
+            border-radius: 30px;
+            margin: 60px 0;
+            text-align: center;
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 1s ease 1.5s;
+        }
+
+        .wine-section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .wine-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: var(--warm-gray);
+            margin-bottom: 30px;
+        }
+
+        .wine-text {
+            font-size: 1.3rem;
+            color: var(--soft-brown);
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.8;
+        }
+
+        .wine-heart {
+            color: var(--dusty-rose);
+            font-size: 2rem;
+            margin-top: 20px;
+            display: inline-block;
+            animation: heartBeat 1.5s infinite;
+        }
+
+        /* Additional Info Section */
+        .info-section {
+            background-color: var(--warm-beige);
+            padding: 60px 0;
+            border-radius: 30px;
+            margin: 60px 0;
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 1s ease 2s;
+        }
+
+        .info-section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .info-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            text-align: center;
+        }
+
+        .info-item {
+            padding: 30px;
+            background-color: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(140, 124, 109, 0.08);
+            transition: all 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            opacity: 0;
+            transform: translateY(20px);
+            animation: infoAppear 0.6s ease forwards;
+        }
+
+        .info-item:nth-child(1) { animation-delay: 2.2s; }
+        .info-item:nth-child(2) { animation-delay: 2.4s; }
+        .info-item:nth-child(3) { animation-delay: 2.6s; }
+
+        @keyframes infoAppear {
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .info-item:hover {
+            transform: translateY(-10px) scale(1.05);
+            box-shadow: 0 20px 40px rgba(140, 124, 109, 0.12);
+            border: 1px solid rgba(232, 180, 180, 0.3);
+        }
+
+        .info-icon {
+            font-size: 2.5rem;
+            color: var(--dusty-rose);
+            margin-bottom: 20px;
+            display: inline-block;
+            transition: all 0.5s ease;
+        }
+
+        .info-item:hover .info-icon {
+            transform: scale(1.2) rotate(15deg);
+            color: var(--blush);
+        }
+
+        .info-text {
+            font-size: 1.2rem;
+            color: var(--soft-brown);
+            transition: all 0.3s ease;
+        }
+
+        /* Map Section */
+        .map-section {
+            padding: 80px 0;
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 1s ease 2.5s;
+        }
+
+        .map-section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .maps-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .map-card {
+            text-align: center;
+        }
+
+        .map-card-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.6rem;
+            color: var(--warm-gray);
+            margin-bottom: 20px;
+        }
+
+        .map-container {
+            height: 400px;
+            width: 100%;
+            border-radius: 25px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(140, 124, 109, 0.1);
+            border: 1px solid rgba(232, 180, 180, 0.2);
+            transition: all 0.5s ease;
+        }
+
+        .map-container:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 30px 60px rgba(140, 124, 109, 0.15);
+            border-color: var(--dusty-rose);
+        }
+
+        /* Contacts Section */
+        .contacts-section {
+            background-color: var(--light-cream);
+            padding: 60px 0;
+            border-radius: 30px;
+            margin: 60px 0;
+            text-align: center;
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 1s ease 3s;
+        }
+
+        .contacts-section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .contacts-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            color: var(--warm-gray);
+            margin-bottom: 20px;
+            font-weight: 500;
+        }
+
+        .contacts-subtitle {
+            font-size: 1.2rem;
+            color: var(--soft-brown);
+            margin-bottom: 40px;
+            font-weight: 300;
+        }
+
+        .contacts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .contact-card {
+            padding: 30px;
+            background-color: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(140, 124, 109, 0.08);
+            transition: all 0.5s ease;
+            border: 1px solid rgba(232, 180, 180, 0.2);
+        }
+
+        .contact-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(140, 124, 109, 0.12);
+            border-color: var(--dusty-rose);
+        }
+
+        .contact-role {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.6rem;
+            color: var(--dusty-rose);
+            margin-bottom: 15px;
+        }
+
+        .contact-phone {
+            font-size: 1.4rem;
+            color: var(--warm-gray);
+            font-weight: 500;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: inline-block;
+            padding: 8px 20px;
+            background-color: var(--light-cream);
+            border-radius: 30px;
+        }
+
+        .contact-phone:hover {
+            background-color: var(--dusty-rose);
+            color: white;
+            transform: scale(1.05);
+        }
+
+        footer {
+            background: linear-gradient(135deg, var(--peach) 0%, var(--soft-apricot) 100%);
+            color: var(--warm-gray);
+            text-align: center;
+            padding: 70px 0 40px;
+            margin-top: 80px;
+            border-top-left-radius: 40px;
+            border-top-right-radius: 40px;
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 1s ease 3.5s;
+        }
+
+        footer.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .footer-text {
+            font-size: 1.4rem;
+            margin-bottom: 30px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.8;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.8s ease 3.8s;
+        }
+
+        footer.visible .footer-text {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .signature {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            margin: 40px 0;
+            color: var(--warm-gray);
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.8s ease 4s;
+        }
+
+        footer.visible .signature {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Countdown Timer в футере */
+        .countdown-section-footer {
+            background-color: rgba(255, 255, 255, 0.5);
+            padding: 40px 0;
+            border-radius: 30px;
+            margin: 40px auto;
+            max-width: 800px;
+        }
+
+        .countdown-title-footer {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            color: var(--warm-gray);
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .countdown-container-footer {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .countdown-item-footer {
+            background-color: white;
+            padding: 20px 15px;
+            border-radius: 15px;
+            min-width: 100px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(140, 124, 109, 0.1);
+            border: 1px solid rgba(232, 180, 180, 0.2);
+        }
+
+        .countdown-number-footer {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: var(--dusty-rose);
+            font-weight: 600;
+        }
+
+        .countdown-label-footer {
+            font-size: 0.9rem;
+            color: var(--soft-brown);
+            margin-top: 5px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .heart {
+            color: var(--blush);
+            margin: 0 10px;
+            animation: heartbeat 1.5s infinite;
+            display: inline-block;
+        }
+
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+
+        .copyright {
+            margin-top: 50px;
+            font-size: 1rem;
+            color: var(--soft-brown);
+            opacity: 0.8;
+        }
+
+        .floating-element {
+            position: fixed;
+            pointer-events: none;
+            z-index: -1;
+            opacity: 0.1;
+            animation: floatAround 20s infinite linear;
+        }
+
+        .heart-float { font-size: 2rem; color: var(--dusty-rose); }
+        .flower-float { font-size: 1.5rem; color: var(--blush); }
+
+        @keyframes floatAround {
+            0% { transform: translate(0, 0) rotate(0deg); }
+            25% { transform: translate(100px, 50px) rotate(90deg); }
+            50% { transform: translate(50px, 100px) rotate(180deg); }
+            75% { transform: translate(-50px, 50px) rotate(270deg); }
+            100% { transform: translate(0, 0) rotate(360deg); }
+        }
+
+        .floating-hearts {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            pointer-events: none;
+            z-index: 100;
+        }
+
+        .floating-heart-small {
+            position: absolute;
+            color: var(--dusty-rose);
+            font-size: 1rem;
+            animation: floatHeart 3s ease-out forwards;
+            opacity: 0;
+        }
+
+        @keyframes floatHeart {
+            0% { transform: translateY(0) translateX(0) scale(1); opacity: 0.8; }
+            100% { transform: translateY(-100px) translateX(30px) scale(0.5); opacity: 0; }
+        }
+
+        @media (max-width: 992px) {
+            .names { font-size: 3.8rem; }
+            .names span { font-size: 3.2rem; }
+            .heart-icon { font-size: 3rem; }
+            .hero-content { padding: 50px 40px; }
+            .section-title { font-size: 2.5rem; }
+            .maps-container { grid-template-columns: 1fr; }
+        }
+
+        @media (max-width: 768px) {
+            .names { font-size: 3rem; }
+            .names span { font-size: 2.5rem; }
+            .heart-icon { font-size: 2.5rem; }
+            .invitation-text { font-size: 1.3rem; }
+            .calendar-date { font-size: 1.4rem; white-space: normal; }
+            .map-container { height: 350px; }
+            .contacts-grid { gap: 20px; }
+        }
+
+        @media (max-width: 480px) {
+            .names { font-size: 2.5rem; }
+            .names span { font-size: 2rem; }
+            .heart-icon { font-size: 2rem; }
+            .hero-content { padding: 40px 25px; }
+            .event-card { padding: 30px 25px; }
+            .contact-phone { font-size: 1.2rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="floating-element heart-float" style="top: 10%; left: 5%;">❤</div>
+    <div class="floating-element flower-float" style="top: 20%; right: 10%;">✽</div>
+    <div class="floating-element heart-float" style="top: 40%; left: 15%;">❤</div>
+    <div class="floating-element flower-float" style="top: 60%; right: 5%;">✽</div>
+    <div class="floating-element heart-float" style="top: 80%; left: 10%;">❤</div>
+
+    <div class="floating-hearts" id="floatingHearts"></div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="names">
+                Павел <span>и</span> Александра <i class="fas fa-heart heart-icon"></i>
+            </h1>
+            <p class="invitation-text">
+                Дорогие друзья и родные! В нашей жизни предстоят счастливые перемены! Мы хотим, чтобы в этот день рядом с нами были самые близкие и дорогие для нас люди. Мы рады пригласить Вас стать свидетелями этого торжества и разделить с нами самые яркие моменты.
+            </p>
+            <div class="calendar">
+                <div class="calendar-header">Свадьба состоится</div>
+                <div class="calendar-date">
+                    22 сентября 2026 года <span class="calendar-heart">❤</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container">
+        <!-- Plan Section (2 слайд) -->
+        <section class="content-section" id="plan">
+            <h2 class="section-title">План дня</h2>
+            <div class="section-subtitle">Наш день будет наполнен любовью, радостью и тёплыми моментами. Ниже - программа торжества, чтобы вы могли быть частью каждого из них.</div>
+
+            <div class="events-container">
+                <div class="event-card">
+                    <div class="event-icon"><i class="fas fa-ring"></i></div>
+                    <h3 class="event-title">Регистрация брака</h3>
+                    <div class="event-time">11:30</div>
+                    <p class="event-location">Екатерининский зал</p>
+                    <p style="font-size: 1.1rem; color: var(--soft-brown); margin-top: 10px;">ул. Офицерская, 47, г. Краснодар</p>
+                </div>
+
+                <div class="event-card">
+                    <div class="event-icon"><i class="fas fa-utensils"></i></div>
+                    <h3 class="event-title">Ресторан и фотосессия</h3>
+                    <div class="event-time">17:00</div>
+                    <p class="event-location">Ресторан "Moments"</p>
+                    <p style="font-size: 1.1rem; color: var(--soft-brown); margin-top: 10px;">ул. Красных Партизан 319, г. Краснодар</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Confirmation Section -->
+        <section class="confirmation-section" id="confirmation">
+            <h2 class="confirmation-title">Подтвердите ваше присутствие</h2>
+            <div class="confirmation-text">
+                Для организации праздника нам важно знать точное количество гостей. Пожалуйста, подтвердите свое присутствие или отсутствие до указанной даты, чтобы мы смогли спланировать нашу свадьбу наилучшим образом!
+            </div>
+            <div class="deadline">до 1 сентября 2026 года</div>
+        </section>
+
+        <!-- Wine Section -->
+        <section class="wine-section" id="wine">
+            <h2 class="wine-title">🎁 Вместо цветов</h2>
+            <div class="wine-text">
+                Мы не хотим обременять Вас выбором букета, поэтому будем рады, если вместо цветов вы принесёте бутылочку своего любимого вина — так наш вечер станет ещё теплее и душевнее
+            </div>
+            <div class="wine-heart">
+                <i class="fas fa-heart"></i>
+            </div>
+        </section>
+
+        <!-- Additional Info Section (поднят выше карты) -->
+        <section class="info-section" id="info">
+            <div class="info-container">
+                <div class="info-item"><div class="info-icon"><i class="fas fa-vest"></i></div><p class="info-text">Дресс-код: праздничный</p></div>
+                <div class="info-item"><div class="info-icon"><i class="fas fa-car"></i></div><p class="info-text">Парковка для гостей предусмотрена</p></div>
+                <div class="info-item"><div class="info-icon"><i class="fas fa-heart"></i></div><p class="info-text">Будем рады видеть вас на обоих мероприятиях</p></div>
+            </div>
+        </section>
+
+        <!-- Map Section с двумя картами -->
+        <section class="map-section" id="map-section">
+            <h2 class="section-title">Места проведения</h2>
+            <div class="maps-container">
+                <div class="map-card">
+                    <div class="map-card-title">Екатерининский зал</div>
+                    <div class="map-container">
+                        <iframe 
+                            src="https://yandex.ru/map-widget/v1/?ll=38.98731%2C45.06015&z=18&l=map&pt=38.98731,45.06015,pm2rdl" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen 
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                    <p style="font-size: 1rem; color: var(--soft-brown); margin-top: 15px;"><i class="fas fa-map-marker-alt" style="color: var(--dusty-rose); margin-right: 8px;"></i>ул. Офицерская, 47, Краснодар</p>
+                </div>
+                <div class="map-card">
+                    <div class="map-card-title">Ресторан "Moments"</div>
+                    <div class="map-container">
+                        <iframe 
+                            src="https://yandex.ru/map-widget/v1/?ll=38.941869%2C45.053793&z=18&l=map&pt=38.941869,45.053793,pm2rdl" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen 
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                    <p style="font-size: 1rem; color: var(--soft-brown); margin-top: 15px;"><i class="fas fa-map-marker-alt" style="color: var(--dusty-rose); margin-right: 8px;"></i>ул. Красных Партизан 319, Краснодар</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contacts Section -->
+        <section class="contacts-section" id="contacts">
+            <div class="contacts-title">Контакты</div>
+            <div class="contacts-subtitle">По всем вопросам Вы можете обратиться к нам</div>
+            <div class="contacts-grid">
+                <div class="contact-card"><div class="contact-role">Жених</div><a href="tel:+79002584567" class="contact-phone">8 (900) 258-45-67</a></div>
+                <div class="contact-card"><div class="contact-role">Невеста</div><a href="tel:+79002618756" class="contact-phone">8 (900) 261-87-56</a></div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer с таймером -->
+    <footer id="footer">
+        <div class="container">
+            <p class="footer-text">Мы будем счастливы видеть вас на нашем празднике! Ваше присутствие станет для нас самым дорогим подарком.</p>
+            <div class="signature">С любовью, Павел и Александра <span class="heart">❤</span></div>
+            
+            <!-- Countdown Timer в футере -->
+            <div class="countdown-section-footer">
+                <h2 class="countdown-title-footer">До свадьбы осталось:</h2>
+                <div class="countdown-container-footer">
+                    <div class="countdown-item-footer"><div class="countdown-number-footer" id="days">000</div><div class="countdown-label-footer">дней</div></div>
+                    <div class="countdown-item-footer"><div class="countdown-number-footer" id="hours">00</div><div class="countdown-label-footer">часов</div></div>
+                    <div class="countdown-item-footer"><div class="countdown-number-footer" id="minutes">00</div><div class="countdown-label-footer">минут</div></div>
+                    <div class="countdown-item-footer"><div class="countdown-number-footer" id="seconds">00</div><div class="countdown-label-footer">секунд</div></div>
+                </div>
+            </div>
+            
+            <div style="font-size: 2rem; color: var(--blush); margin: 30px 0;">✽ ✽ ✽</div>
+            <p class="copyright">22 сентября 2026 года</p>
+        </div>
+    </footer>
+
+    <script>
+        // Countdown Timer
+        function updateCountdown() {
+            const weddingDate = new Date('September 22, 2026 11:30:00').getTime();
+            const now = new Date().getTime();
+            const timeLeft = weddingDate - now;
+            
+            const days = Math.floor(timeLeft / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((timeLeft % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((timeLeft % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((timeLeft % (1000 * 60)) / 1000);
+            
+            document.getElementById('days').textContent = days.toString().padStart(3, '0');
+            document.getElementById('hours').textContent = hours.toString().padStart(2, '0');
+            document.getElementById('minutes').textContent = minutes.toString().padStart(2, '0');
+            document.getElementById('seconds').textContent = seconds.toString().padStart(2, '0');
+            
+            if (timeLeft < 0) {
+                clearInterval(countdownInterval);
+                document.querySelector('.countdown-container-footer').innerHTML = '<div style="font-size: 1.5rem; color: var(--dusty-rose);">Свадьба состоялась! Спасибо, что были с нами!</div>';
+            }
+        }
+        
+        const countdownInterval = setInterval(updateCountdown, 1000);
+        updateCountdown();
+        
+        // Floating Hearts Animation
+        function createFloatingHeart() {
+            const container = document.getElementById('floatingHearts');
+            const heart = document.createElement('div');
+            heart.className = 'floating-heart-small';
+            heart.innerHTML = '❤';
+            heart.style.position = 'absolute';
+            heart.style.bottom = '0px';
+            heart.style.right = Math.random() * 100 + 'px';
+            heart.style.fontSize = (Math.random() * 20 + 10) + 'px';
+            heart.style.animationDuration = (Math.random() * 2 + 2) + 's';
+            heart.style.animationDelay = Math.random() + 's';
+            container.appendChild(heart);
+            setTimeout(() => heart.remove(), 3000);
+        }
+        setInterval(createFloatingHeart, 2000);
+        
+        // Scroll animation observer
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('visible');
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+        
+        document.querySelectorAll('.content-section, .confirmation-section, .wine-section, .info-section, .map-section, .contacts-section, footer').forEach(section => observer.observe(section));
+        
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                const planSection = document.querySelector('#plan');
+                if (planSection) planSection.classList.add('visible');
+            }, 800);
+        });
+    </script>
+</body>
+</html>
